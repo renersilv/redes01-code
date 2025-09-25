@@ -1,0 +1,111 @@
+=== INÍCIO DOS EXPERIMENTOS DE PREDIÇÃO DE ARESTAS TEMPORAIS ===
+Data/Hora: 2025-09-25 15:58:34.893741
+Log sendo salvo em: C:\Users\rener.menezes\OneDrive\MIA\Projetos Python\src\Redes\Trabalho01\Results\registros.log
+
+Carregando dataset Enron...
+Dataset carregado: 1053479 arestas entre 2000-01-01 14:36:00 e 2000-12-30 20:49:00
+Executando experimento com 11 períodos...
+Concluído Enron: 32 resultados coletados
+
+Carregando dataset CollegeMsg...
+Dataset carregado: 59835 arestas entre 2004-04-15 14:56:01 e 2004-10-26 07:52:22
+Executando experimento com 6 períodos...
+Concluído CollegeMsg: 12 resultados coletados
+
+=== RESULTADOS SALVOS ===
+Arquivo: C:\Users\rener.menezes\OneDrive\MIA\Projetos Python\src\Redes\Trabalho01\Results\resultados_predicao.csv
+Total de resultados: 44
+
+=== ESTATÍSTICAS RESUMIDAS ===
+                                         auc               precision_k_100        
+                                        mean     std count            mean     std
+dataset_name modelo                                                               
+CollegeMsg   Adamic_Adar              0.6574  0.0355     3          0.1400  0.0889
+             CCPA                     0.6351  0.0375     3          0.0033  0.0058
+             Jaccard                  0.6305  0.0317     3          0.0067  0.0115
+             Preferential_Attachment  0.8529  0.0494     3          0.2033  0.0850
+Enron        Adamic_Adar              0.8430  0.0285     8          0.9850  0.0120
+             CCPA                     0.8364  0.0282     8          0.8825  0.1162
+             Jaccard                  0.8361  0.0283     8          0.8825  0.1162
+             Preferential_Attachment  0.9077  0.0118     8          0.9638  0.0226
+
+=== EXPERIMENTOS CONCLUÍDOS ===
+Log completo salvo em: C:\Users\rener.menezes\OneDrive\MIA\Projetos Python\src\Redes\Trabalho01\Results\registros.log
+
+======================================================================
+🚀 INICIANDO ANÁLISE DE RESULTADOS DE PREDIÇÃO DE ARESTAS
+📅 Data/Hora: 2025-09-25 16:01:49.908993
+======================================================================
+✓ Dados carregados com sucesso de: Redes/Trabalho01/Results/resultados_predicao.csv
+✓ Registros encontrados: 44
+✓ Colunas disponíveis: ['iteracao', 'dataset_name', 'periodo_treino_inicio', 'periodo_treino_fim', 'periodo_teste_inicio', 'periodo_teste_fim', 'modelo', 'auc', 'precision_k_100', 'num_arestas_treino', 'num_arestas_teste', 'num_candidatos']
+
+============================================================
+TAREFA 1: TABELA DE RESUMO DA PERFORMANCE
+============================================================
+
+RESUMO DA PERFORMANCE MÉDIA POR DATASET E MODELO:
+-------------------------------------------------------
+Dataset         Modelo               AUC Médio    Precision@100  
+-------------------------------------------------------
+CollegeMsg      Adamic_Adar          0.6574       0.1400         
+CollegeMsg      CCPA                 0.6351       0.0033         
+CollegeMsg      Jaccard              0.6305       0.0067         
+CollegeMsg      Preferential_Attachment 0.8529       0.2033         
+Enron           Adamic_Adar          0.8430       0.9850         
+Enron           CCPA                 0.8364       0.8825         
+Enron           Jaccard              0.8361       0.8825         
+Enron           Preferential_Attachment 0.9077       0.9638         
+-------------------------------------------------------
+
+============================================================
+TAREFA 2: GRÁFICOS DE BARRAS COMPARATIVOS
+============================================================
+✓ Gráfico salvo: Redes/Trabalho01/Results\comparacao_auc_enron.png
+✓ Gráfico salvo: Redes/Trabalho01/Results\comparacao_auc_collegemsg.png
+
+============================================================
+TAREFA 3: GRÁFICOS DE LINHA (EVOLUÇÃO TEMPORAL)
+============================================================
+✓ Gráfico salvo: Redes/Trabalho01/Results\evolucao_auc_enron.png
+✓ Gráfico salvo: Redes/Trabalho01/Results\evolucao_auc_collegemsg.png
+
+============================================================
+TAREFA 5: VISUALIZAÇÃO DE SUBGRAFO (PLACEHOLDER)
+============================================================
+Esta função deve ser implementada e chamada manualmente pelo usuário
+para análises específicas de predições em subgrafos da rede.
+
+Parâmetros necessários:
+- caminho_dados_originais: Path para os dados originais da rede
+- data_analise: Data específica para análise
+- id_no_central: ID do nó central para análise do subgrafo
+- raio_subgrafo: Raio do subgrafo a ser analisado
+- modelo_escolhido: Modelo para fazer as predições
+
+============================================================
+ESTATÍSTICAS ADICIONAIS
+============================================================
+
+📊 VISÃO GERAL DOS DADOS:
+   • Total de experimentos: 44
+   • Datasets únicos: 2
+   • Modelos únicos: 4
+   • Iterações por dataset: {'CollegeMsg': 3, 'Enron': 8}
+
+📈 ESTATÍSTICAS DE PERFORMANCE:
+   • AUC médio geral: 0.8117
+   • AUC mediano: 0.8422
+   • Desvio padrão AUC: 0.0952
+   • Precision@100 médio: 0.6993
+
+🔢 ESTATÍSTICAS DA REDE:
+   • Arestas de treino (média): 35623
+   • Arestas de teste (média): 3849
+   • Candidatos (média): 10000
+
+======================================================================
+✅ ANÁLISE CONCLUÍDA COM SUCESSO!
+✅ Todos os gráficos foram salvos na pasta: Redes/Trabalho01/Results
+📄 Log completo salvo em: C:\Users\rener.menezes\OneDrive\MIA\Projetos Python\src\Redes\Trabalho01\Results\registros.log
+======================================================================
